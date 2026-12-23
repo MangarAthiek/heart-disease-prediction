@@ -245,3 +245,12 @@ kaggle.json
 
 # Operating system
 .DS_Store
+
+# Generated model files
+models/*.joblib
+models/*.pkl
+
+# Generated reports
+reports/figures/*.png
+reports/metrics/*.json
+reports/metrics/*.txt
