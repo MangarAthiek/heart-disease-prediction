@@ -127,5 +127,5 @@ See the repository directory structure for the complete organization of notebook
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/MangarAthiek/heart-disease-prediction.git
 cd heart-disease-prediction
